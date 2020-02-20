@@ -2,5 +2,5 @@ Welcome to my training_github wiki!  This repository and associated wiki are use
 
 ## Topics
 
-* Git and GitHub
+* [Git and GitHub](https://github.com/JimMcCarter-Rayonier/training_github/wiki/Git-and-GitHub)
 * R Package Development and GitHub
