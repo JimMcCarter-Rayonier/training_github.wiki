@@ -57,6 +57,8 @@ GitHub Desktop provides a simple interface for managing and syncrhonizing reposi
 
 ### Wiki
 
+#### Cloning Wiki Repositories so you can add images
+
 ### Settings
 
 
