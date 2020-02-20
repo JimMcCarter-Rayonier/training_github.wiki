@@ -7,6 +7,25 @@ There are two potential workflows for creating an R package and collaborating vi
 * Create repo on GitHub, download, then create package in the local files.
 * Create R package local, create repository locally, publish to GitHub
 
+# Get Started
+
+Make sure you have the devtools, roxygen2, testthat, and knitr packages.  If not use ```install.packages(c("devtools", "roxygen2", "testthat", "knitr"))``` to install them.
+
+* Call ```usethis::create_package()```.  This will create:
+  * An R/ folder
+  * A basic DESCRIPTION file
+  * A basic NAMESPACE file
+
+It is no longer suggested to use package.skeleton() function.
+
+The only required argument to `create_package()` is the path where the new package will live.
+
+```R
+create_package( "path_to_package/packagename" )
+```
+
+You will also want to go to the Build tab in RStudio, select Configure Build Tools, then click the Configure button next to Generate documentation with Roxygen and make sure all items are checked to let roxygen do as much work for you as possbile.
+
 # Anatomy of an R Package
 
 * Package
@@ -47,7 +66,21 @@ The file includes:
 
 ## Test
 
-Enable testing with...
+Setup a testing structure with :
+```R
+usethis::use_testthat()
+```
+This will:
+* Create tests/testthat folder
+* Add testthat to the Suggests section of the DESCRIPTION file
+* Create tests/.testthat.R that runs all tests in the testthat folder
+
+Once setup the workflow is:
+* Modify code and tests
+* Test pacakge with Ctrl+Shift+T or devtools::test()
+* Repeast until all tests pass
+
+For more information see: https://r-pkgs.org/tests.html
 
 ## Documentation
 
