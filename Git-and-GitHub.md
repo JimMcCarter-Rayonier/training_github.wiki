@@ -13,6 +13,28 @@ Git is version control software that can be used locally for file versioning but
 
 ## Anatomy of a Git Repository
 
+Your local repository lives in the **.git** folder (on Windows it might be hidden depending on your Windows Explorer folder settings).  Inside this folder are the following:
+
+* hooks (folder)
+* info (folder)
+* objects (folder)
+* refs (folder)
+* config
+* description
+* HEAD
+
+**NOTE: Don't mess with these!!!**
+
+## Git Workflow
+
+* Create files
+* Add to Repository
+* Update/Edit files
+* Commit to repository
+* Edit/Update files
+* Check for modifications
+* Commit to repository
+
 # GitHub
 
 GitHub offers plans for free, professional, and enterprise/organizational accounts.  Repositories can be hosted on github.com or privately with enterprise accounts.  Because of security concerns with enterprise accounts, repositories hosted in an organization are not treated the same as free or professional repositories.   You login to your free/professional account and can be associated with one or more organizations.
