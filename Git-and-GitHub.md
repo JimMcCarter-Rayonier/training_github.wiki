@@ -47,6 +47,8 @@ GitHub Desktop provides a simple interface for managing and syncrhonizing reposi
 
 ## Anatomy of a GitHub Repository
 
+[[/images/GitHub-Tabs.png]]
+
 ### Code
 
 ### Issues
