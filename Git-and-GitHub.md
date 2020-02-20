@@ -4,4 +4,37 @@ This wiki page provides streamlined information on the use of Git and GitHub.
 
 # Git
 
+Git is version control software that can be used locally for file versioning but also in collaboration with other developers through sharing of repositories across networks.
+
+## Getting Started
+
+* Download and install Git software from https://git-scm.com/.  Install using default options.
+* Optionally download and install TortoiseGit from https://tortoisegit.org/.  Install with default options after Git has been installed.
+
+## Anatomy of a Git Repository
+
 # GitHub
+
+GitHub offers plans for free, professional, and enterprise/organizational accounts.  Repositories can be hosted on github.com or privately with enterprise accounts.  Because of security concerns with enterprise accounts, repositories hosted in an organization are not treated the same as free or professional repositories.   You login to your free/professional account and can be associated with one or more organizations.
+
+NOTE:  GitHub free accounts have limitations on number of collaborators on private repositories.
+
+GitHub Desktop provides a simple interface for managing and syncrhonizing repositories between local and hosted.
+
+**WARNING:** Never *git add*, *commit*, or *push* sensitive information to a remote repository.  Sensitive information can include but is not limited to: passwords, SSH keys, AWS access keys, credit card numbers, PIN numbers, etc.
+
+## Anatomy of a GitHub Repository
+
+### Code
+
+### Issues
+
+### Pull Requests
+
+### Project
+
+### Wiki
+
+### Settings
+
+
